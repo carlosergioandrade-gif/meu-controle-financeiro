@@ -2,6 +2,11 @@
 
 Aplicativo web instalável (PWA) para Android, com armazenamento local no navegador e funcionamento offline após a primeira abertura.
 
+## Identidade visual
+- Marca em verde-escuro, verde-esmeralda e dourado.
+- Ícone próprio em SVG e PNG (192 e 512 px) para instalação no Android.
+- Slogan: Planeje • Controle • Realize.
+
 ## Abas
 - Início: boas-vindas e atalhos, sem exibir saldo, receitas ou despesas.
 - Financeiro: saldo do período, receitas, despesas, gráfico e lançamentos.
